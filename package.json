@@ -1,5 +1,5 @@
 {
-  "name": "@advdylantest/advantech-gais-mcp",
+  "name": "@gais/advantech-gais-mcp",
   "version": "1.0.5",
   "bin": {
     "gais-mcp": "./build/index.js"
@@ -24,7 +24,7 @@
   "license": "ISC",
   "repository": {
     "type": "git",
-    "url": "https://github.com/dylanadv/advantech-gais-mcp.git"
+    "url": "https://github.com/aide-support/advantech-gais-mcp.git"
   },
   "description": "A MCP server implementation for monitoring system status via Grafana and Prometheus",
   "dependencies": {
